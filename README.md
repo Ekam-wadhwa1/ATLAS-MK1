@@ -32,7 +32,7 @@ total- apprx 55,000 INR
 
 If you think this project is cool, or if it helps you brainstorm your own hardware stack, consider giving it a star! It keeps me motivated to keep documenting and pushing clean updates. thank you
 
-[![GitHub Stars](https://img.shields.io/github/stars/Ekam-wadhwa1/ugv-autonomous-rover?style=social)](https://github.com/Ekam-wadhwa1/ugv-autonomous-rover/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/Ekam-wadhwa1/ugv-autonomous-rover?style=social)](https://github.com/Ekam-wadhwa1/ATLAS-MK1)
 
 ## 🤝 Connect With Me
 
